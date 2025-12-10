@@ -1,0 +1,51 @@
+/* assets/styles.css */
+.stApp {
+  background: linear-gradient(180deg,#f6f8fb,#ffffff);
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+ 
+.kpi-card {
+  padding: 12px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(15,23,42,0.06);
+  text-align: center;
+}
+ 
+.kpi-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0b5fff;
+}
+ 
+.kpi-label {
+  font-size: 12px;
+  color: #6b7280;
+}
+ 
+.table {
+  border-collapse: collapse;
+  width: 100%;
+}
+ 
+.table th, .table td {
+  border: 1px solid #e6eef6;
+  padding: 8px;
+  text-align: left;
+}
+ 
+.table th {
+  background: #0b5fff;
+  color: white;
+}
+ 
+.header {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:12px;
+}
+
+.header h1 {
+    color: #FF0000;
+}

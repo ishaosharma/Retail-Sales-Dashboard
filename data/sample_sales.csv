@@ -1,0 +1,7 @@
+date,store,product,sales
+2021-01-01,Store A,Widget,120.50
+2021-01-01,Store B,Gadget,80.00
+2021-01-02,Store A,Widget,150.75
+2021-01-03,Store B,Widget,90.00
+2021-01-03,Store A,Gizmo,60.00
+2021-02-01,Store B,Gadget,200.00 
